@@ -68,7 +68,7 @@ test('Assignment #3 Events List Locators and Text Assertions', async ({ page }) 
     expect(eventPrice).toContain('$');
 
     // the available seat count parsed from the seats text is greater than 0.
-    const availableSeats = parseInt(seatsText, 10);
+    const availableSeats = parseInt(seatsText ?? '0', 10);
     console.log(availableSeats);
     expect(availableSeats).toBeGreaterThan(0);
 
